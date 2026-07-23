@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Corner</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <nav>
+        <h2>Food Corner</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <section id="home" class="hero">
+
+        <h1>Welcome to Food Corner</h1>
+
+        <p>Fresh & Delicious Food Every Day</p>
+
+        <button>Order Now</button>
+
+    </section>
+
+  
+
+    <section id="menu">
+
+        <h2>Our Menu</h2>
+
+
+        <div class="buttons">
+
+            <button onclick="filterSelection('all')">All</button>
+
+            <button onclick="filterSelection('indian')">Indian</button>
+
+            <button onclick="filterSelection('chinese')">Chinese</button>
+
+            <button onclick="filterSelection('italian')">Italian</button>
+
+            <button onclick="filterSelection('dessert')">Dessert</button>
+
+        </div>
+        <div class="menu-container">
+
+            <div class="card indian">
+                <img src="./assets/briyani.jpg">
+                <h3>Biryani</h3>
+                <p>₹250</p>
+                <button>Order</button>
+            </div>
+
+            <div class="card indian">
+                <img src="./assets/dosa.jpg">
+                <h3>Dosa</h3>
+                <p>₹300</p>
+                <button>Order</button>
+            </div>
+
+            <div class="card chinese">
+                <img src="./assets/noodles.jpg">
+                <h3>Noodles</h3>
+                <p>₹180</p>
+                <button>Order</button>
+            </div>
+
+            <div class="card chinese">
+                <img src="./assets/fried.jpg">
+                <h3>Fried Rice</h3>
+                <p>₹190</p>
+                <button>Order</button>
+            </div>
+
+            <div class="card italian">
+                <img src="./assets/pizza.jpg">
+                <h3>Pizza</h3>
+                <p>₹350</p>
+                <button>Order</button>
+            </div>
+
+            <div class="card italian">
+                <img src="./assets/pastha.jpg">
+                <h3>Pasta</h3>
+                <p>₹280</p>
+                <button>Order</button>
+            </div>
+
+            <div class="card dessert">
+                <img src="./assets/cake.jpg">
+                <h3>Cake</h3>
+                <p>₹150</p>
+                <button>Order</button>
+            </div>
+
+            <div class="card dessert">
+                <img src="./assets/ice.jpg">
+                <h3>Ice Cream</h3>
+                <p>₹120</p>
+                <button>Order</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="gallery">
+
+        <h2>Gallery</h2>
+
+        <div class="gallery">
+
+            <img src="./assets/r1.jpg">
+            <img src="./assets/r2.jpg">
+           
+
+        </div>
+
+    </section>
+
+
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <input type="text" placeholder="Name" required>
+
+            <input type="email" placeholder="Email" required>
+
+            <input type="tel" placeholder="Phone">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button type="submit">Send</button>
+
+        </form>
+
+    </section>
+
+    
+
+    <footer>
+
+        <h3>Food Corner</h3>
+
+        <p> Coimbatore</p>
+
+        <p>9876543210</p>
+
+        <p>foodcorner@gmail.com</p>
+
+        <p>©2026 Food Corner</p>
+
+    </footer>
+
+  
+
+    <button id="topBtn" onclick="topFunction()">
+        top
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
